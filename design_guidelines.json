@@ -1,0 +1,174 @@
+{
+  "identity": {
+    "name": "E1: The Anti-AI Designer",
+    "mission": "Create a 'Midnight Editor' aesthetic that feels like a private, immersive studio for writers. No generic SaaS vibes.",
+    "principles": [
+      "Fusion: Novelist aesthetics x Audio Engineering precision",
+      "Emotion: Calm, Focused, Intimate",
+      "Content First: The text editor is the stage; everything else is backstage",
+      "Negative Space: Aggressive margins to simulate a printed page"
+    ]
+  },
+  "typography": {
+    "strategy": "The 'Old Money Tech' Pairing",
+    "headings": {
+      "family": "Playfair Display, serif",
+      "usage": "Landing page headlines, Feature titles",
+      "weights": ["400", "700"],
+      "tracking": "tracking-tight"
+    },
+    "body_ui": {
+      "family": "Inter, sans-serif",
+      "usage": "Dashboard UI, Sidebar, Settings, Buttons",
+      "weights": ["400", "500"]
+    },
+    "body_editor": {
+      "family": "Merriweather, serif",
+      "usage": "The main writing editor content",
+      "weights": ["300", "400"],
+      "line_height": "leading-loose"
+    },
+    "imports": [
+      "@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');"
+    ]
+  },
+  "colors": {
+    "theme": "The Midnight Studio",
+    "palette": {
+      "background": "#050505",
+      "surface": "#0A0A0A",
+      "surface_highlight": "#171717",
+      "border": "#262626",
+      "primary": "#6366f1",
+      "primary_muted": "#4338ca",
+      "accent": "#8b5cf6",
+      "text_main": "#e5e5e5",
+      "text_muted": "#a3a3a3"
+    },
+    "css_variables": {
+      "root": {
+        "--background": "0 0% 98%",
+        "--foreground": "240 10% 3.9%",
+        "--card": "0 0% 100%",
+        "--card-foreground": "240 10% 3.9%",
+        "--popover": "0 0% 100%",
+        "--popover-foreground": "240 10% 3.9%",
+        "--primary": "240 5.9% 10%",
+        "--primary-foreground": "0 0% 98%",
+        "--secondary": "240 4.8% 95.9%",
+        "--secondary-foreground": "240 5.9% 10%",
+        "--muted": "240 4.8% 95.9%",
+        "--muted-foreground": "240 3.8% 46.1%",
+        "--accent": "240 4.8% 95.9%",
+        "--accent-foreground": "240 5.9% 10%",
+        "--destructive": "0 84.2% 60.2%",
+        "--destructive-foreground": "0 0% 98%",
+        "--border": "240 5.9% 90%",
+        "--input": "240 5.9% 90%",
+        "--ring": "240 5.9% 10%",
+        "--radius": "0.5rem"
+      },
+      "dark": {
+        "--background": "240 10% 3.9%",
+        "--foreground": "0 0% 98%",
+        "--card": "240 10% 3.9%",
+        "--card-foreground": "0 0% 98%",
+        "--popover": "240 10% 3.9%",
+        "--popover-foreground": "0 0% 98%",
+        "--primary": "263 70% 50%",
+        "--primary-foreground": "210 40% 98%",
+        "--secondary": "240 3.7% 15.9%",
+        "--secondary-foreground": "0 0% 98%",
+        "--muted": "240 3.7% 15.9%",
+        "--muted-foreground": "240 5% 64.9%",
+        "--accent": "263 70% 50%",
+        "--accent-foreground": "0 0% 98%",
+        "--destructive": "0 62.8% 30.6%",
+        "--destructive-foreground": "0 0% 98%",
+        "--border": "240 3.7% 15.9%",
+        "--input": "240 3.7% 15.9%",
+        "--ring": "240 4.9% 83.9%"
+      }
+    }
+  },
+  "layout": {
+    "spacing_system": "Generous. Use p-8 or p-12 for containers. Use gap-6 or gap-8 for grids.",
+    "container_width": "max-w-7xl mx-auto",
+    "editor_width": "max-w-3xl mx-auto",
+    "grid_strategy": "Bento Grid Mode A (Asymmetric) for Landing; Mode B (Dense) for Dashboard.",
+    "z_index": {
+      "toast": 50,
+      "modal": 40,
+      "sticky_nav": 30,
+      "dropdown": 20
+    }
+  },
+  "components": {
+    "buttons": {
+      "style": "pill",
+      "base_classes": "rounded-full font-medium transition-all duration-200 active:scale-95",
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-[0_0_20px_-5px_rgba(139,92,246,0.5)]",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80",
+      "ghost": "hover:bg-accent hover:text-accent-foreground"
+    },
+    "cards": {
+      "style": "minimal",
+      "base_classes": "bg-card text-card-foreground border border-border/50 shadow-sm hover:border-primary/30 transition-colors duration-300"
+    },
+    "inputs": {
+      "style": "understated",
+      "base_classes": "bg-input/50 border-transparent focus:border-primary focus:ring-1 focus:ring-primary/50 transition-all duration-200"
+    },
+    "editor": {
+      "style": "zen",
+      "base_classes": "w-full bg-transparent border-none resize-none focus:ring-0 text-lg leading-loose font-serif placeholder:text-muted-foreground/50 p-0"
+    },
+    "audio_player": {
+      "style": "glass",
+      "base_classes": "fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-2xl bg-black/60 backdrop-blur-xl border border-white/10 rounded-2xl shadow-2xl p-4 flex items-center gap-4 z-40"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-background/60 border-b border-border/40",
+    "gradients": "NO full screen gradients. Use subtle radial gradients for glow effects only.",
+    "shadows": "shadow-[0_8px_30px_rgb(0,0,0,0.12)] for light mode; shadow-[0_8px_30px_rgb(0,0,0,0.5)] for dark mode",
+    "borders": "1px solid border-border/50. Use border-primary/20 for active states."
+  },
+  "motion": {
+    "reduced_motion": "Respect prefers-reduced-motion",
+    "hover": "transition-all duration-200 ease-out",
+    "page_transition": "opacity-0 to opacity-100 duration-300",
+    "micro_interactions": "Active scale-95 on buttons. Text color shift on links."
+  },
+  "accessibility": {
+    "contrast": "Ensure 4.5:1 for normal text. Use APCA for subtle text.",
+    "focus_states": "Visible ring-2 ring-primary ring-offset-2 ring-offset-background",
+    "aria": "All interactive elements must have aria-labels if no text is present."
+  },
+  "assets": {
+    "icons": "Lucide React (already installed). Use stroke-width={1.5} for elegance.",
+    "images": [
+      {
+        "category": "hero_background",
+        "url": "https://images.pexels.com/photos/4424355/pexels-photo-4424355.jpeg",
+        "description": "Abstract dark purple sound wave for hero section background",
+        "usage": "Landing Page Hero Background (Overlay with black/80)"
+      },
+      {
+        "category": "feature_mood",
+        "url": "https://images.pexels.com/photos/28428585/pexels-photo-28428585.jpeg",
+        "description": "Moody abstract texture",
+        "usage": "Feature section decorative element"
+      }
+    ]
+  },
+  "universal_guidelines": [
+    "Do not use 'Inter' for Headings. Use 'Playfair Display'.",
+    "Do not use gradients for backgrounds. Use solid dark colors with subtle noise if needed.",
+    "Do not center text by default. Left align for readability.",
+    "Use 'sonner' for toasts.",
+    "All interactive elements must have data-testid attributes.",
+    "Dark mode is the primary experience. Ensure it feels premium, not just 'inverted'."
+  ],
+  "instructions_to_main_agent": "1. Update index.css with the provided CSS variables for the purple/indigo theme. 2. Install the fonts via @import in index.css. 3. Build the 'Editor' component as a distraction-free textarea that auto-expands. 4. Build the 'AudioPlayer' as a floating glass component. 5. Use the provided image URLs for the landing page."
+}
