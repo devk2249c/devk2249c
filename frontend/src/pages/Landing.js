@@ -31,7 +31,7 @@ const Landing = () => {
       <section className="pt-32 pb-20 px-6">
         <div className="max-w-4xl mx-auto text-left">
           <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight mb-6" data-testid="hero-title">
-            Turn your stories into<br />
+            <span className="text-foreground">Turn your stories into</span><br />
             <span className="text-primary">cinematic audio</span>
           </h1>
           <p className="text-lg text-muted-foreground max-w-2xl mb-8">
@@ -56,7 +56,7 @@ const Landing = () => {
       {/* How It Works */}
       <section className="py-20 px-6 border-t border-border/40">
         <div className="max-w-6xl mx-auto">
-          <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-12 text-left">
+          <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-12 text-left text-foreground">
             How it works
           </h2>
           <div className="grid md:grid-cols-3 gap-8">
@@ -64,7 +64,7 @@ const Landing = () => {
               <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4">
                 <BookOpen className="w-5 h-5 text-primary" strokeWidth={1.5} />
               </div>
-              <h3 className="font-medium text-lg mb-2">1. Paste your chapter</h3>
+              <h3 className="font-medium text-lg mb-2 text-foreground">1. Paste your chapter</h3>
               <p className="text-muted-foreground text-sm">
                 Write or paste your story content. Upload .txt or .docx files directly.
               </p>
@@ -73,7 +73,7 @@ const Landing = () => {
               <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4">
                 <Sparkles className="w-5 h-5 text-primary" strokeWidth={1.5} />
               </div>
-              <h3 className="font-medium text-lg mb-2">2. Choose your style</h3>
+              <h3 className="font-medium text-lg mb-2 text-foreground">2. Choose your style</h3>
               <p className="text-muted-foreground text-sm">
                 Select genre, mood, and narrator voice to match your story's tone.
               </p>
@@ -82,7 +82,7 @@ const Landing = () => {
               <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4">
                 <Mic className="w-5 h-5 text-primary" strokeWidth={1.5} />
               </div>
-              <h3 className="font-medium text-lg mb-2">3. Generate audio</h3>
+              <h3 className="font-medium text-lg mb-2 text-foreground">3. Generate audio</h3>
               <p className="text-muted-foreground text-sm">
                 AI creates narration with contextual sound effects automatically.
               </p>
@@ -94,7 +94,7 @@ const Landing = () => {
       {/* Features */}
       <section className="py-20 px-6 border-t border-border/40">
         <div className="max-w-6xl mx-auto">
-          <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-12 text-left">
+          <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-12 text-left text-foreground">
             Built for storytellers
           </h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
