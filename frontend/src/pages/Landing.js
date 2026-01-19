@@ -100,42 +100,42 @@ const Landing = () => {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             <div className="p-6 border border-border/50 rounded-lg bg-card" data-testid="feature-voices">
               <Mic className="w-5 h-5 text-primary mb-4" strokeWidth={1.5} />
-              <h3 className="font-medium mb-2">Professional voices</h3>
+              <h3 className="font-medium mb-2 text-foreground">Professional voices</h3>
               <p className="text-sm text-muted-foreground">
                 Choose from expressive male and female AI narrators.
               </p>
             </div>
             <div className="p-6 border border-border/50 rounded-lg bg-card" data-testid="feature-sounds">
               <Sparkles className="w-5 h-5 text-primary mb-4" strokeWidth={1.5} />
-              <h3 className="font-medium mb-2">Smart sound effects</h3>
+              <h3 className="font-medium mb-2 text-foreground">Smart sound effects</h3>
               <p className="text-sm text-muted-foreground">
                 Automatic ambience and effects based on your story content.
               </p>
             </div>
             <div className="p-6 border border-border/50 rounded-lg bg-card" data-testid="feature-download">
               <Download className="w-5 h-5 text-primary mb-4" strokeWidth={1.5} />
-              <h3 className="font-medium mb-2">Download MP3</h3>
+              <h3 className="font-medium mb-2 text-foreground">Download MP3</h3>
               <p className="text-sm text-muted-foreground">
                 Export your audio and use it anywhere you want.
               </p>
             </div>
             <div className="p-6 border border-border/50 rounded-lg bg-card" data-testid="feature-share">
               <Share2 className="w-5 h-5 text-primary mb-4" strokeWidth={1.5} />
-              <h3 className="font-medium mb-2">Private sharing</h3>
+              <h3 className="font-medium mb-2 text-foreground">Private sharing</h3>
               <p className="text-sm text-muted-foreground">
                 Generate secure links to share previews with beta readers.
               </p>
             </div>
             <div className="p-6 border border-border/50 rounded-lg bg-card" data-testid="feature-genres">
               <BookOpen className="w-5 h-5 text-primary mb-4" strokeWidth={1.5} />
-              <h3 className="font-medium mb-2">Genre presets</h3>
+              <h3 className="font-medium mb-2 text-foreground">Genre presets</h3>
               <p className="text-sm text-muted-foreground">
                 Fantasy, Romance, Thriller — optimized audio for each genre.
               </p>
             </div>
             <div className="p-6 border border-border/50 rounded-lg bg-card" data-testid="feature-moods">
               <Headphones className="w-5 h-5 text-primary mb-4" strokeWidth={1.5} />
-              <h3 className="font-medium mb-2">Mood settings</h3>
+              <h3 className="font-medium mb-2 text-foreground">Mood settings</h3>
               <p className="text-sm text-muted-foreground">
                 Calm, Emotional, Tense, Dark — set the perfect atmosphere.
               </p>
@@ -147,7 +147,7 @@ const Landing = () => {
       {/* CTA Section */}
       <section className="py-20 px-6 border-t border-border/40">
         <div className="max-w-2xl mx-auto text-center">
-          <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-4">
+          <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-4 text-foreground">
             Ready to bring your stories to life?
           </h2>
           <p className="text-muted-foreground mb-8">
