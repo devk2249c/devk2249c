@@ -75,7 +75,7 @@ const Pricing = () => {
 
       <main className="max-w-5xl mx-auto px-6 py-16">
         <div className="text-center mb-12">
-          <h1 className="font-display text-3xl sm:text-4xl font-semibold mb-4" data-testid="pricing-title">
+          <h1 className="font-display text-3xl sm:text-4xl font-semibold mb-4 text-foreground" data-testid="pricing-title">
             Simple, transparent pricing
           </h1>
           <p className="text-muted-foreground max-w-lg mx-auto">
@@ -94,10 +94,10 @@ const Pricing = () => {
               <CardHeader>
                 <div className="flex items-center gap-2 mb-2">
                   {plan.highlighted && <Crown className="w-5 h-5 text-primary" />}
-                  <CardTitle className="font-display text-xl">{plan.name}</CardTitle>
+                  <CardTitle className="font-display text-xl text-foreground">{plan.name}</CardTitle>
                 </div>
                 <div className="flex items-baseline gap-1">
-                  <span className="text-3xl font-semibold">{plan.price}</span>
+                  <span className="text-3xl font-semibold text-foreground">{plan.price}</span>
                   {plan.period && <span className="text-muted-foreground">{plan.period}</span>}
                 </div>
                 <CardDescription>{plan.description}</CardDescription>
@@ -143,7 +143,7 @@ const Pricing = () => {
             <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-4">
               <Zap className="w-6 h-6 text-primary" />
             </div>
-            <h2 className="font-display text-2xl font-semibold mb-4">
+            <h2 className="font-display text-2xl font-semibold mb-4 text-foreground">
               Ready to upgrade?
             </h2>
             <p className="text-muted-foreground mb-8">
@@ -154,7 +154,7 @@ const Pricing = () => {
             <div className="grid sm:grid-cols-2 gap-4 text-left">
               <Card className="border-border/50">
                 <CardContent className="p-6">
-                  <h3 className="font-medium mb-2">Pay via Razorpay</h3>
+                  <h3 className="font-medium mb-2 text-foreground">Pay via Razorpay</h3>
                   <p className="text-sm text-muted-foreground mb-4">
                     Click the link below to complete your payment securely.
                   </p>
@@ -173,7 +173,7 @@ const Pricing = () => {
               
               <Card className="border-border/50">
                 <CardContent className="p-6">
-                  <h3 className="font-medium mb-2 flex items-center gap-2">
+                  <h3 className="font-medium mb-2 flex items-center gap-2 text-foreground">
                     <MessageCircle className="w-4 h-4" />
                     Contact Support
                   </h3>
