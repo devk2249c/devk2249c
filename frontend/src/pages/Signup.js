@@ -41,7 +41,7 @@ const Signup = () => {
             <Headphones className="w-8 h-8 text-primary" strokeWidth={1.5} />
             <span className="font-display text-2xl font-semibold">StoryWave</span>
           </Link>
-          <h1 className="font-display text-2xl font-semibold mb-2">Create your account</h1>
+          <h1 className="font-display text-2xl font-semibold mb-2 text-foreground">Create your account</h1>
           <p className="text-sm text-muted-foreground">
             Start turning stories into audio
           </p>

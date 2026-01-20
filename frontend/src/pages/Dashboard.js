@@ -176,7 +176,7 @@ const Dashboard = () => {
       <main className="max-w-7xl mx-auto px-6 py-8">
         {/* Welcome */}
         <div className="mb-8">
-          <h1 className="font-display text-2xl font-semibold mb-1" data-testid="welcome-message">
+          <h1 className="font-display text-2xl font-semibold mb-1 text-foreground" data-testid="welcome-message">
             Welcome, {user?.name}
           </h1>
           <p className="text-muted-foreground text-sm">
@@ -200,7 +200,7 @@ const Dashboard = () => {
         {showEditor && (
           <Card className="mb-8 border-border/50" data-testid="story-editor">
             <CardHeader className="pb-4">
-              <CardTitle className="font-display text-lg">New Chapter</CardTitle>
+              <CardTitle className="font-display text-lg text-foreground">New Chapter</CardTitle>
             </CardHeader>
             <CardContent>
               <form onSubmit={handleCreateStory} className="space-y-6">
@@ -327,7 +327,7 @@ const Dashboard = () => {
 
         {/* Stories List */}
         <div className="space-y-4">
-          <h2 className="font-display text-lg font-medium">Your Chapters</h2>
+          <h2 className="font-display text-lg font-medium text-foreground">Your Chapters</h2>
           
           {loading ? (
             <div className="flex items-center justify-center py-12">
@@ -354,7 +354,7 @@ const Dashboard = () => {
                   <CardContent className="p-6">
                     <div className="flex items-start justify-between gap-4">
                       <div className="flex-1 min-w-0">
-                        <h3 className="font-medium mb-1 truncate">{story.title}</h3>
+                        <h3 className="font-medium mb-1 truncate text-foreground">{story.title}</h3>
                         <p className="text-sm text-muted-foreground mb-3">
                           {story.word_count} words • {story.genre} • {story.mood} • {story.voice} voice
                         </p>
