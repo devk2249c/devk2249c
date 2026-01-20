@@ -112,7 +112,7 @@ const SharedAudio = () => {
           <span className="inline-block px-3 py-1 text-xs bg-primary/10 text-primary rounded-full mb-4">
             Shared Audio
           </span>
-          <h1 className="font-display text-2xl font-semibold mb-2" data-testid="shared-title">
+          <h1 className="font-display text-2xl font-semibold mb-2 text-foreground" data-testid="shared-title">
             {audioData.title}
           </h1>
           <p className="text-sm text-muted-foreground">
